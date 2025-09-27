@@ -1,0 +1,21 @@
+{
+  "name": "truebuilders-website",
+  "version": "1.0.0",
+  "description": "TrueBuilders professional construction services landing page",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000",
+    "build": "echo 'Build complete - static files ready for deployment'"
+  },
+  "keywords": [
+    "construction",
+    "building",
+    "landing-page",
+    "website"
+  ],
+  "author": "TrueBuilders",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
